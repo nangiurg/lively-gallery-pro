@@ -1,0 +1,15 @@
+{
+  "AppVersion": "2.0",
+  "Type": "app",
+  "FileName": "index.html",
+  "Title": "Lively Gallery Pro",
+  "Thumbnail": "icons/thumbnail.png",
+  "Preview": "icons/preview.gif",
+  "Desc": "Motor de wallpapers modular: reproductor de imagenes/video con efectos de particulas (lluvia, nieve, sol) totalmente configurables.",
+  "Author": "Fernando",
+  "License": "license.txt",
+  "Contact": "",
+  "IsAbsolutePath": false,
+  "Arguments": "",
+  "WindowsVersion": "10 y superior"
+}

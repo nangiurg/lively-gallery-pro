@@ -1,0 +1,33 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - run: npm ci
+      - run: npm run build
+
+      # Lively espera el paquete con livelyInfo.json en la raíz.
+      - name: Empaquetar para Lively
+        run: |
+          mkdir -p package
+          cp -r dist/* package/
+          cp public/livelyInfo.json package/
+          cd package && zip -r ../lively-gallery-pro.zip .
+
+      - name: Publicar release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: lively-gallery-pro.zip

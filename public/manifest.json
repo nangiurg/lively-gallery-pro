@@ -1,0 +1,46 @@
+{
+  "appearance": {
+    "type": "group",
+    "text": "Appearance",
+    "items": {
+      "blur": { "type": "slider", "text": "Blur", "min": 0, "max": 20, "value": 0, "step": 1 },
+      "brightness": { "type": "slider", "text": "Brightness", "min": 0, "max": 200, "value": 100, "step": 1 },
+      "contrast": { "type": "slider", "text": "Contrast", "min": 0, "max": 200, "value": 100, "step": 1 },
+      "saturation": { "type": "slider", "text": "Saturation", "min": 0, "max": 200, "value": 100, "step": 1 },
+      "hue": { "type": "slider", "text": "Hue", "min": 0, "max": 360, "value": 0, "step": 1 },
+      "overlayColor": { "type": "color", "text": "Overlay", "value": "#000000" },
+      "overlayOpacity": { "type": "slider", "text": "Overlay Opacity", "min": 0, "max": 100, "value": 0, "step": 1 }
+    }
+  },
+  "effects": {
+    "type": "group",
+    "text": "Effects",
+    "items": {
+      "rainEnabled": { "type": "checkbox", "text": "Rain", "value": false },
+      "rainIntensity": { "type": "slider", "text": "Rain: Intensity", "min": 0, "max": 100, "value": 50, "step": 1 },
+      "rainWind": { "type": "slider", "text": "Rain: Wind", "min": -50, "max": 50, "value": 0, "step": 1 },
+      "rainSize": { "type": "slider", "text": "Rain: Size", "min": 1, "max": 10, "value": 3, "step": 1 },
+      "rainOpacity": { "type": "slider", "text": "Rain: Opacity", "min": 0, "max": 100, "value": 60, "step": 1 },
+
+      "snowEnabled": { "type": "checkbox", "text": "Snow", "value": false },
+      "snowAmount": { "type": "slider", "text": "Snow: Amount", "min": 0, "max": 100, "value": 50, "step": 1 },
+      "snowWind": { "type": "slider", "text": "Snow: Wind", "min": -50, "max": 50, "value": 0, "step": 1 },
+      "snowScale": { "type": "slider", "text": "Snow: Scale", "min": 1, "max": 10, "value": 3, "step": 1 },
+      "snowSpeed": { "type": "slider", "text": "Snow: Speed", "min": 1, "max": 10, "value": 3, "step": 1 },
+
+      "sunEnabled": { "type": "checkbox", "text": "Sun", "value": false },
+      "sunIntensity": { "type": "slider", "text": "Sun: Intensity", "min": 0, "max": 100, "value": 50, "step": 1 },
+      "sunAngle": { "type": "slider", "text": "Sun: Angle", "min": 0, "max": 360, "value": 45, "step": 1 },
+      "sunGlow": { "type": "slider", "text": "Sun: Glow", "min": 0, "max": 100, "value": 50, "step": 1 }
+    }
+  },
+  "playback": {
+    "type": "group",
+    "text": "Playback",
+    "items": {
+      "slideDuration": { "type": "slider", "text": "Slide duration (s)", "min": 3, "max": 120, "value": 15, "step": 1 },
+      "shuffle": { "type": "checkbox", "text": "Shuffle", "value": false },
+      "mediaFolder": { "type": "folderDropdown", "text": "Media folder", "value": "" }
+    }
+  }
+}
